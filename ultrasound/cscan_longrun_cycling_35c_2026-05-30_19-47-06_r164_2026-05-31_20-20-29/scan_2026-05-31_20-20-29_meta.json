@@ -1,0 +1,47 @@
+{
+  "scan_id": "scan_2026-05-31_20-20-29",
+  "session_id": "cscan_longrun_cycling_35c_2026-05-30_19-47-06_r164_2026-05-31_20-20-29",
+  "scan_name": "longrun_cycling_35c_2026-05-30_19-47-06_r164",
+  "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r164_2026-05-31_20-20-29",
+  "timestamp_iso": "2026-05-31T19:29:29.189276+00:00",
+  "instrument": "TiePie HS5",
+  "fs_hz": 20000000.0,
+  "detected_prf_hz": 4996.25,
+  "gate_us": [
+    25.0,
+    50.0
+  ],
+  "gate_samples": 500,
+  "sync_thresholds_v": [
+    1.25,
+    3.0
+  ],
+  "ch1_range_requested_v": 5.0,
+  "ch1_range_actual_v": 5.0,
+  "partial": false,
+  "roi_w_mm": 80.0,
+  "roi_h_mm": 72.0,
+  "pitch_mm": 0.5,
+  "speed_mm_s": 25.0,
+  "accel_mm_s2": 800.0,
+  "accel_mode": "auto",
+  "accel_source": "auto_speed_based",
+  "x_motion_model": "trapezoid_centered_in_capture",
+  "nlines": 144,
+  "ncols": 500,
+  "save_waveforms": true,
+  "feature_map_file": "scan_2026-05-31_20-20-29.npz",
+  "line_files_dir": "lines_raw/",
+  "line_timing_fields": [
+    "line_perf_end_s",
+    "line_perf_start_s",
+    "line_pulse_count",
+    "line_temperature_max_c",
+    "line_temperature_mean_c",
+    "line_temperature_min_c",
+    "line_temperature_n",
+    "line_unix_center_s",
+    "line_unix_end_s",
+    "line_unix_start_s"
+  ]
+}

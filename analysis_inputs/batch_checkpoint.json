@@ -1,0 +1,1034 @@
+{
+  "batch_ts": "2026-05-30_19-47-06",
+  "prefix": "longrun_cycling_35c",
+  "started_iso": "2026-05-30T19:47:06",
+  "base_url": "http://127.0.0.1:8000",
+  "config": {
+    "roi_w": 80.0,
+    "roi_h": 72.0,
+    "pitch": 0.5,
+    "speed": 25.0,
+    "accel_mode": "auto",
+    "accel_mm_s2": 800.0,
+    "cols": 500,
+    "cmap": "turbo",
+    "save_waveforms": true
+  },
+  "completed": [
+    {
+      "run_idx": 1,
+      "scan_id": "scan_2026-05-30_19-47-06",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r001_2026-05-30_19-47-06",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 2,
+      "scan_id": "scan_2026-05-30_19-56-09",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r002_2026-05-30_19-56-09",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 3,
+      "scan_id": "scan_2026-05-30_20-05-11",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r003_2026-05-30_20-05-11",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 4,
+      "scan_id": "scan_2026-05-30_20-14-13",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r004_2026-05-30_20-14-13",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 5,
+      "scan_id": "scan_2026-05-30_20-23-16",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r005_2026-05-30_20-23-16",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 6,
+      "scan_id": "scan_2026-05-30_20-32-18",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r006_2026-05-30_20-32-18",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 7,
+      "scan_id": "scan_2026-05-30_20-41-20",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r007_2026-05-30_20-41-20",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 8,
+      "scan_id": "scan_2026-05-30_20-50-22",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r008_2026-05-30_20-50-22",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 9,
+      "scan_id": "scan_2026-05-30_20-59-25",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r009_2026-05-30_20-59-25",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 10,
+      "scan_id": "scan_2026-05-30_21-08-27",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r010_2026-05-30_21-08-27",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 11,
+      "scan_id": "scan_2026-05-30_21-17-29",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r011_2026-05-30_21-17-29",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 12,
+      "scan_id": "scan_2026-05-30_21-26-32",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r012_2026-05-30_21-26-32",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 13,
+      "scan_id": "scan_2026-05-30_21-35-34",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r013_2026-05-30_21-35-34",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 14,
+      "scan_id": "scan_2026-05-30_21-44-36",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r014_2026-05-30_21-44-36",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 15,
+      "scan_id": "scan_2026-05-30_21-53-39",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r015_2026-05-30_21-53-39",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 16,
+      "scan_id": "scan_2026-05-30_22-02-41",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r016_2026-05-30_22-02-41",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 17,
+      "scan_id": "scan_2026-05-30_22-11-43",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r017_2026-05-30_22-11-43",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 18,
+      "scan_id": "scan_2026-05-30_22-20-46",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r018_2026-05-30_22-20-46",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 19,
+      "scan_id": "scan_2026-05-30_22-29-48",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r019_2026-05-30_22-29-48",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 20,
+      "scan_id": "scan_2026-05-30_22-38-50",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r020_2026-05-30_22-38-50",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 21,
+      "scan_id": "scan_2026-05-30_22-47-52",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r021_2026-05-30_22-47-52",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 22,
+      "scan_id": "scan_2026-05-30_22-56-55",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r022_2026-05-30_22-56-55",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 23,
+      "scan_id": "scan_2026-05-30_23-05-57",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r023_2026-05-30_23-05-57",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 24,
+      "scan_id": "scan_2026-05-30_23-14-59",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r024_2026-05-30_23-14-59",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 25,
+      "scan_id": "scan_2026-05-30_23-24-02",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r025_2026-05-30_23-24-02",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 26,
+      "scan_id": "scan_2026-05-30_23-33-04",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r026_2026-05-30_23-33-04",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 27,
+      "scan_id": "scan_2026-05-30_23-42-06",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r027_2026-05-30_23-42-06",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 28,
+      "scan_id": "scan_2026-05-30_23-51-09",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r028_2026-05-30_23-51-09",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 29,
+      "scan_id": "scan_2026-05-31_00-00-11",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r029_2026-05-31_00-00-11",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 30,
+      "scan_id": "scan_2026-05-31_00-09-13",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r030_2026-05-31_00-09-13",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 31,
+      "scan_id": "scan_2026-05-31_00-18-16",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r031_2026-05-31_00-18-16",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 32,
+      "scan_id": "scan_2026-05-31_00-27-18",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r032_2026-05-31_00-27-18",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 33,
+      "scan_id": "scan_2026-05-31_00-36-20",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r033_2026-05-31_00-36-20",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 34,
+      "scan_id": "scan_2026-05-31_00-45-23",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r034_2026-05-31_00-45-23",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 35,
+      "scan_id": "scan_2026-05-31_00-54-25",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r035_2026-05-31_00-54-25",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 36,
+      "scan_id": "scan_2026-05-31_01-03-27",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r036_2026-05-31_01-03-27",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 37,
+      "scan_id": "scan_2026-05-31_01-12-30",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r037_2026-05-31_01-12-30",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 38,
+      "scan_id": "scan_2026-05-31_01-21-32",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r038_2026-05-31_01-21-32",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 39,
+      "scan_id": "scan_2026-05-31_01-30-34",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r039_2026-05-31_01-30-34",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 40,
+      "scan_id": "scan_2026-05-31_01-39-37",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r040_2026-05-31_01-39-37",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 41,
+      "scan_id": "scan_2026-05-31_01-48-39",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r041_2026-05-31_01-48-39",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 42,
+      "scan_id": "scan_2026-05-31_01-57-41",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r042_2026-05-31_01-57-41",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 43,
+      "scan_id": "scan_2026-05-31_02-06-44",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r043_2026-05-31_02-06-44",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 44,
+      "scan_id": "scan_2026-05-31_02-15-46",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r044_2026-05-31_02-15-46",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 45,
+      "scan_id": "scan_2026-05-31_02-24-48",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r045_2026-05-31_02-24-48",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 46,
+      "scan_id": "scan_2026-05-31_02-33-51",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r046_2026-05-31_02-33-51",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 47,
+      "scan_id": "scan_2026-05-31_02-42-53",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r047_2026-05-31_02-42-53",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 48,
+      "scan_id": "scan_2026-05-31_02-51-55",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r048_2026-05-31_02-51-55",
+      "elapsed_s": 537.9
+    },
+    {
+      "run_idx": 49,
+      "scan_id": "scan_2026-05-31_03-00-55",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r049_2026-05-31_03-00-55",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 50,
+      "scan_id": "scan_2026-05-31_03-09-57",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r050_2026-05-31_03-09-57",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 51,
+      "scan_id": "scan_2026-05-31_03-19-00",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r051_2026-05-31_03-19-00",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 52,
+      "scan_id": "scan_2026-05-31_03-28-02",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r052_2026-05-31_03-28-02",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 53,
+      "scan_id": "scan_2026-05-31_03-37-04",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r053_2026-05-31_03-37-04",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 54,
+      "scan_id": "scan_2026-05-31_03-46-07",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r054_2026-05-31_03-46-07",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 55,
+      "scan_id": "scan_2026-05-31_03-55-09",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r055_2026-05-31_03-55-09",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 56,
+      "scan_id": "scan_2026-05-31_04-04-11",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r056_2026-05-31_04-04-11",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 57,
+      "scan_id": "scan_2026-05-31_04-13-14",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r057_2026-05-31_04-13-14",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 58,
+      "scan_id": "scan_2026-05-31_04-22-16",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r058_2026-05-31_04-22-16",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 59,
+      "scan_id": "scan_2026-05-31_04-31-19",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r059_2026-05-31_04-31-19",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 60,
+      "scan_id": "scan_2026-05-31_04-40-21",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r060_2026-05-31_04-40-21",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 61,
+      "scan_id": "scan_2026-05-31_04-49-23",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r061_2026-05-31_04-49-23",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 62,
+      "scan_id": "scan_2026-05-31_04-58-26",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r062_2026-05-31_04-58-26",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 63,
+      "scan_id": "scan_2026-05-31_05-07-28",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r063_2026-05-31_05-07-28",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 64,
+      "scan_id": "scan_2026-05-31_05-16-30",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r064_2026-05-31_05-16-30",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 65,
+      "scan_id": "scan_2026-05-31_05-25-33",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r065_2026-05-31_05-25-33",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 66,
+      "scan_id": "scan_2026-05-31_05-34-35",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r066_2026-05-31_05-34-35",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 67,
+      "scan_id": "scan_2026-05-31_05-43-37",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r067_2026-05-31_05-43-37",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 68,
+      "scan_id": "scan_2026-05-31_05-52-40",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r068_2026-05-31_05-52-40",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 69,
+      "scan_id": "scan_2026-05-31_06-01-42",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r069_2026-05-31_06-01-42",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 70,
+      "scan_id": "scan_2026-05-31_06-10-44",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r070_2026-05-31_06-10-44",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 71,
+      "scan_id": "scan_2026-05-31_06-19-47",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r071_2026-05-31_06-19-47",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 72,
+      "scan_id": "scan_2026-05-31_06-28-49",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r072_2026-05-31_06-28-49",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 73,
+      "scan_id": "scan_2026-05-31_06-37-51",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r073_2026-05-31_06-37-51",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 74,
+      "scan_id": "scan_2026-05-31_06-46-54",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r074_2026-05-31_06-46-54",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 75,
+      "scan_id": "scan_2026-05-31_06-55-56",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r075_2026-05-31_06-55-56",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 76,
+      "scan_id": "scan_2026-05-31_07-04-59",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r076_2026-05-31_07-04-59",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 77,
+      "scan_id": "scan_2026-05-31_07-14-01",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r077_2026-05-31_07-14-01",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 78,
+      "scan_id": "scan_2026-05-31_07-23-03",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r078_2026-05-31_07-23-03",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 79,
+      "scan_id": "scan_2026-05-31_07-32-06",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r079_2026-05-31_07-32-06",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 80,
+      "scan_id": "scan_2026-05-31_07-41-08",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r080_2026-05-31_07-41-08",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 81,
+      "scan_id": "scan_2026-05-31_07-50-10",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r081_2026-05-31_07-50-10",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 82,
+      "scan_id": "scan_2026-05-31_07-59-13",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r082_2026-05-31_07-59-13",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 83,
+      "scan_id": "scan_2026-05-31_08-08-15",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r083_2026-05-31_08-08-15",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 84,
+      "scan_id": "scan_2026-05-31_08-17-18",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r084_2026-05-31_08-17-18",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 85,
+      "scan_id": "scan_2026-05-31_08-26-20",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r085_2026-05-31_08-26-20",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 86,
+      "scan_id": "scan_2026-05-31_08-35-22",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r086_2026-05-31_08-35-22",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 87,
+      "scan_id": "scan_2026-05-31_08-44-25",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r087_2026-05-31_08-44-25",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 88,
+      "scan_id": "scan_2026-05-31_08-53-27",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r088_2026-05-31_08-53-27",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 89,
+      "scan_id": "scan_2026-05-31_09-02-29",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r089_2026-05-31_09-02-29",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 90,
+      "scan_id": "scan_2026-05-31_09-11-32",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r090_2026-05-31_09-11-32",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 91,
+      "scan_id": "scan_2026-05-31_09-20-34",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r091_2026-05-31_09-20-34",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 92,
+      "scan_id": "scan_2026-05-31_09-29-36",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r092_2026-05-31_09-29-36",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 93,
+      "scan_id": "scan_2026-05-31_09-38-39",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r093_2026-05-31_09-38-39",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 94,
+      "scan_id": "scan_2026-05-31_09-47-41",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r094_2026-05-31_09-47-41",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 95,
+      "scan_id": "scan_2026-05-31_09-56-43",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r095_2026-05-31_09-56-43",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 96,
+      "scan_id": "scan_2026-05-31_10-05-46",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r096_2026-05-31_10-05-46",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 97,
+      "scan_id": "scan_2026-05-31_10-14-48",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r097_2026-05-31_10-14-48",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 98,
+      "scan_id": "scan_2026-05-31_10-23-51",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r098_2026-05-31_10-23-51",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 99,
+      "scan_id": "scan_2026-05-31_10-32-53",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r099_2026-05-31_10-32-53",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 100,
+      "scan_id": "scan_2026-05-31_10-41-55",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r100_2026-05-31_10-41-55",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 101,
+      "scan_id": "scan_2026-05-31_10-50-58",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r101_2026-05-31_10-50-58",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 102,
+      "scan_id": "scan_2026-05-31_11-00-00",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r102_2026-05-31_11-00-00",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 103,
+      "scan_id": "scan_2026-05-31_11-09-02",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r103_2026-05-31_11-09-02",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 104,
+      "scan_id": "scan_2026-05-31_11-18-05",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r104_2026-05-31_11-18-05",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 105,
+      "scan_id": "scan_2026-05-31_11-27-07",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r105_2026-05-31_11-27-07",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 106,
+      "scan_id": "scan_2026-05-31_11-36-09",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r106_2026-05-31_11-36-09",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 107,
+      "scan_id": "scan_2026-05-31_11-45-12",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r107_2026-05-31_11-45-12",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 108,
+      "scan_id": "scan_2026-05-31_11-54-14",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r108_2026-05-31_11-54-14",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 109,
+      "scan_id": "scan_2026-05-31_12-03-17",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r109_2026-05-31_12-03-17",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 110,
+      "scan_id": "scan_2026-05-31_12-12-19",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r110_2026-05-31_12-12-19",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 111,
+      "scan_id": "scan_2026-05-31_12-21-21",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r111_2026-05-31_12-21-21",
+      "elapsed_s": 540.5
+    },
+    {
+      "run_idx": 112,
+      "scan_id": "scan_2026-05-31_12-30-24",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r112_2026-05-31_12-30-24",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 113,
+      "scan_id": "scan_2026-05-31_12-39-26",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r113_2026-05-31_12-39-26",
+      "elapsed_s": 540.5
+    },
+    {
+      "run_idx": 114,
+      "scan_id": "scan_2026-05-31_12-48-29",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r114_2026-05-31_12-48-29",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 115,
+      "scan_id": "scan_2026-05-31_12-57-31",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r115_2026-05-31_12-57-31",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 116,
+      "scan_id": "scan_2026-05-31_13-06-34",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r116_2026-05-31_13-06-34",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 117,
+      "scan_id": "scan_2026-05-31_13-15-36",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r117_2026-05-31_13-15-36",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 118,
+      "scan_id": "scan_2026-05-31_13-24-38",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r118_2026-05-31_13-24-38",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 119,
+      "scan_id": "scan_2026-05-31_13-33-41",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r119_2026-05-31_13-33-41",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 120,
+      "scan_id": "scan_2026-05-31_13-42-43",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r120_2026-05-31_13-42-43",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 121,
+      "scan_id": "scan_2026-05-31_13-51-46",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r121_2026-05-31_13-51-46",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 122,
+      "scan_id": "scan_2026-05-31_14-00-48",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r122_2026-05-31_14-00-48",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 123,
+      "scan_id": "scan_2026-05-31_14-09-50",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r123_2026-05-31_14-09-50",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 124,
+      "scan_id": "scan_2026-05-31_14-18-53",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 125,
+      "scan_id": "scan_2026-05-31_14-27-55",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r125_2026-05-31_14-27-55",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 126,
+      "scan_id": "scan_2026-05-31_14-36-57",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r126_2026-05-31_14-36-57",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 127,
+      "scan_id": "scan_2026-05-31_14-46-00",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r127_2026-05-31_14-46-00",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 128,
+      "scan_id": "scan_2026-05-31_14-55-02",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r128_2026-05-31_14-55-02",
+      "elapsed_s": 540.5
+    },
+    {
+      "run_idx": 129,
+      "scan_id": "scan_2026-05-31_15-04-05",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r129_2026-05-31_15-04-05",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 130,
+      "scan_id": "scan_2026-05-31_15-13-07",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r130_2026-05-31_15-13-07",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 131,
+      "scan_id": "scan_2026-05-31_15-22-10",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r131_2026-05-31_15-22-10",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 132,
+      "scan_id": "scan_2026-05-31_15-31-12",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r132_2026-05-31_15-31-12",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 133,
+      "scan_id": "scan_2026-05-31_15-40-14",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r133_2026-05-31_15-40-14",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 134,
+      "scan_id": "scan_2026-05-31_15-49-17",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r134_2026-05-31_15-49-17",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 135,
+      "scan_id": "scan_2026-05-31_15-58-19",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r135_2026-05-31_15-58-19",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 136,
+      "scan_id": "scan_2026-05-31_16-07-21",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r136_2026-05-31_16-07-21",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 137,
+      "scan_id": "scan_2026-05-31_16-16-24",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r137_2026-05-31_16-16-24",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 138,
+      "scan_id": "scan_2026-05-31_16-25-26",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r138_2026-05-31_16-25-26",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 139,
+      "scan_id": "scan_2026-05-31_16-34-29",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r139_2026-05-31_16-34-29",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 140,
+      "scan_id": "scan_2026-05-31_16-43-31",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r140_2026-05-31_16-43-31",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 141,
+      "scan_id": "scan_2026-05-31_16-52-33",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r141_2026-05-31_16-52-33",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 142,
+      "scan_id": "scan_2026-05-31_17-01-36",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r142_2026-05-31_17-01-36",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 143,
+      "scan_id": "scan_2026-05-31_17-10-38",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r143_2026-05-31_17-10-38",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 144,
+      "scan_id": "scan_2026-05-31_17-19-41",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r144_2026-05-31_17-19-41",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 145,
+      "scan_id": "scan_2026-05-31_17-28-43",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r145_2026-05-31_17-28-43",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 146,
+      "scan_id": "scan_2026-05-31_17-37-46",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r146_2026-05-31_17-37-46",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 147,
+      "scan_id": "scan_2026-05-31_17-46-48",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r147_2026-05-31_17-46-48",
+      "elapsed_s": 540.3
+    },
+    {
+      "run_idx": 148,
+      "scan_id": "scan_2026-05-31_17-55-50",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r148_2026-05-31_17-55-50",
+      "elapsed_s": 540.6
+    },
+    {
+      "run_idx": 149,
+      "scan_id": "scan_2026-05-31_18-04-53",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r149_2026-05-31_18-04-53",
+      "elapsed_s": 540.5
+    },
+    {
+      "run_idx": 150,
+      "scan_id": "scan_2026-05-31_18-13-55",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r150_2026-05-31_18-13-55",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 151,
+      "scan_id": "scan_2026-05-31_18-22-58",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r151_2026-05-31_18-22-58",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 152,
+      "scan_id": "scan_2026-05-31_18-32-00",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r152_2026-05-31_18-32-00",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 153,
+      "scan_id": "scan_2026-05-31_18-41-02",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r153_2026-05-31_18-41-02",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 154,
+      "scan_id": "scan_2026-05-31_18-50-05",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r154_2026-05-31_18-50-05",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 155,
+      "scan_id": "scan_2026-05-31_18-59-07",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r155_2026-05-31_18-59-07",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 156,
+      "scan_id": "scan_2026-05-31_19-08-10",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r156_2026-05-31_19-08-10",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 157,
+      "scan_id": "scan_2026-05-31_19-17-12",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r157_2026-05-31_19-17-12",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 158,
+      "scan_id": "scan_2026-05-31_19-26-15",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r158_2026-05-31_19-26-15",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 159,
+      "scan_id": "scan_2026-05-31_19-35-17",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r159_2026-05-31_19-35-17",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 160,
+      "scan_id": "scan_2026-05-31_19-44-19",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r160_2026-05-31_19-44-19",
+      "elapsed_s": 540.5
+    },
+    {
+      "run_idx": 161,
+      "scan_id": "scan_2026-05-31_19-53-22",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r161_2026-05-31_19-53-22",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 162,
+      "scan_id": "scan_2026-05-31_20-02-24",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r162_2026-05-31_20-02-24",
+      "elapsed_s": 540.5
+    },
+    {
+      "run_idx": 163,
+      "scan_id": "scan_2026-05-31_20-11-27",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r163_2026-05-31_20-11-27",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 164,
+      "scan_id": "scan_2026-05-31_20-20-29",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r164_2026-05-31_20-20-29",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 165,
+      "scan_id": "scan_2026-05-31_20-29-32",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r165_2026-05-31_20-29-32",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 166,
+      "scan_id": "scan_2026-05-31_20-38-34",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r166_2026-05-31_20-38-34",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 167,
+      "scan_id": "scan_2026-05-31_20-47-37",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r167_2026-05-31_20-47-37",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 168,
+      "scan_id": "scan_2026-05-31_20-56-39",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r168_2026-05-31_20-56-39",
+      "elapsed_s": 540.4
+    },
+    {
+      "run_idx": 169,
+      "scan_id": "scan_2026-05-31_21-05-41",
+      "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r169_2026-05-31_21-05-41",
+      "elapsed_s": 540.4
+    }
+  ],
+  "failed": []
+}

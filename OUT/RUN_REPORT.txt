@@ -1,0 +1,59 @@
+
+===== STEP 0 : ROI mask =====
+  x_mm (500,), y_mm (144,); mask (144, 500) sum=24648 (expect 24648)
+  OK ROI pixel count matches.
+  sub tab_distal   : 7663 px
+  sub interior     : 9796 px
+  sub tab_proximal : 7189 px
+  sub total = 24648 (expect 24648) -> OK
+
+===== STEP 1 : noise floor A (repeatability) =====
+  6 repeat scans
+  amplitude sigma_ROI=2.219 mV (expect ~2.22) mean=1561
+  tof       sigma_ROI=4.7 ns (expect ~4.7) mean=8562
+  energy    sigma_ROI=0.0814 a.u. (expect ~0.081) mean=28.26
+
+===== STEP 2 : SOC labels + Coulomb count + OCV =====
+  step 5: label=20% coulomb=20.0% OK
+  step 7: label=40% coulomb=40.0% OK
+  step 9: label=60% coulomb=60.0% OK
+  step11: label=80% coulomb=80.0% OK
+  OCV 20%: dV_total=-20.00 mV, end_slope=-0.0510 mV/min
+  OCV 40%: dV_total=-19.00 mV, end_slope=-0.0254 mV/min
+  OCV 60%: dV_total=-25.00 mV, end_slope=-0.0264 mV/min
+  OCV 80%: dV_total=-24.00 mV, end_slope=-0.0177 mV/min
+
+===== STEP 3 : temperature =====
+  20%: sigma_T=52.21 mC span=273.8 mC mean=35.910 C env3sig_ToF=8.30 ns n=1872
+  40%: sigma_T=68.73 mC span=308.3 mC mean=35.859 C env3sig_ToF=10.93 ns n=1872
+  60%: sigma_T=61.41 mC span=286.9 mC mean=35.860 C env3sig_ToF=9.76 ns n=1872
+  80%: sigma_T=63.57 mC span=286.1 mC mean=35.863 C env3sig_ToF=10.11 ns n=1872
+  ALL-rest sigma_T = 65.30 mC (expect ~65.7)
+
+===== STEP 4 : full-mask evolution =====
+  20% amplitude slope=-0.1463/min dfit=-15.87mV dfit/sigA=7.15 p=0.144
+  20% tof       slope=-0.09287/min dfit=-10.07ns dfit/sigA=2.14 p=0.594 dfit/env=1.21
+  20% energy    slope=-0.004284/min dfit=-0.4647a.u. dfit/sigA=5.71 p=0.434
+  40% amplitude slope=-0.2639/min dfit=-28.63mV dfit/sigA=12.90 p=0.0112
+  40% tof       slope=-0.7015/min dfit=-76.1ns dfit/sigA=16.19 p=0.0234 dfit/env=6.96
+  40% energy    slope=-0.009974/min dfit=-1.082a.u. dfit/sigA=13.29 p=0.00319
+  60% amplitude slope=-0.2516/min dfit=-27.3mV dfit/sigA=12.30 p=0.00309
+  60% tof       slope=-0.5333/min dfit=-57.86ns dfit/sigA=12.31 p=0.109 dfit/env=5.93
+  60% energy    slope=-0.008979/min dfit=-0.9741a.u. dfit/sigA=11.97 p=0.0101
+  80% amplitude slope=+0.07277/min dfit=+7.895mV dfit/sigA=3.56 p=0.0341
+  80% tof       slope=+0.6004/min dfit=+65.14ns dfit/sigA=13.86 p=0.0179 dfit/env=6.44
+  80% energy    slope=+0.003899/min dfit=+0.423a.u. dfit/sigA=5.20 p=0.00132
+
+===== STEP 5 : spatial (tab vs distal) =====
+  20% amplitude D_dfit=+16.28mV prox_dfit=-7.071 distal_dfit=-24.12 D_dfit/sigA=7.34 p=0.0041
+  20% tof       D_dfit=+14.41ns prox_dfit=-3.447 distal_dfit=-16.5 D_dfit/sigA=3.07 p=0.0025
+  20% energy    D_dfit=+0.4582a.u. prox_dfit=-0.261 distal_dfit=-0.7323 D_dfit/sigA=5.63 p=0.125
+  40% amplitude D_dfit=+28.35mV prox_dfit=-17.38 distal_dfit=-42.77 D_dfit/sigA=12.78 p=0.000109
+  40% tof       D_dfit=-22.31ns prox_dfit=-90.81 distal_dfit=-63.88 D_dfit/sigA=4.75 p=0.266
+  40% energy    D_dfit=+1.071a.u. prox_dfit=-0.5639 distal_dfit=-1.634 D_dfit/sigA=13.16 p=3.04e-05
+  60% amplitude D_dfit=+24.77mV prox_dfit=-10.64 distal_dfit=-35 D_dfit/sigA=11.16 p=0.016
+  60% tof       D_dfit=-31.05ns prox_dfit=-76.53 distal_dfit=-52.82 D_dfit/sigA=6.61 p=0.0292
+  60% energy    D_dfit=+0.8732a.u. prox_dfit=-0.3913 distal_dfit=-1.19 D_dfit/sigA=10.73 p=0.0561
+  80% amplitude D_dfit=-15.42mV prox_dfit=+1.109 distal_dfit=+17.7 D_dfit/sigA=6.95 p=0.00202
+  80% tof       D_dfit=+17.05ns prox_dfit=+77.08 distal_dfit=+56.02 D_dfit/sigA=3.63 p=0.000653
+  80% energy    D_dfit=-0.6268a.u. prox_dfit=+0.06221 distal_dfit=+0.7543 D_dfit/sigA=7.70 p=0.00334

@@ -1,0 +1,5 @@
+SOC,dV_total_mV,end_slope_mV_per_min,still_drifting
+20,-20.0,-0.051,True
+40,-19.0,-0.0254,True
+60,-25.0,-0.0264,True
+80,-24.0,-0.0177,True

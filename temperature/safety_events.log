@@ -1,0 +1,4 @@
+[2026-05-30T19:46:40] [INFO] === safety watchdog start ===
+[2026-05-30T19:46:40] [INFO]   poll=10.0s, trip=45.0C, warn_high=38.0C, warn_low=32.0C
+[2026-05-30T19:46:40] [INFO]   output: d:\SIOT\Ultrasound-Imaging-for-Li-ion-Battery-main\data\raw\temperature\watchdog_2026-05-30_19-46-40
+[2026-05-30T19:46:40] [INFO]   watchdog is read-only on /api/temp/status; trip path: /api/stop + taskkill batch + best-effort M140 S0

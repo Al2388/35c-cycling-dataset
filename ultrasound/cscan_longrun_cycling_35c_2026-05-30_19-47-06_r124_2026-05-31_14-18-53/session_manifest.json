@@ -1,0 +1,35 @@
+{
+  "mode": "cscan",
+  "state": "completed",
+  "session_id": "cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53",
+  "session_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53",
+  "timestamp_iso": "2026-05-31T13:27:49.961569+00:00",
+  "progress": {
+    "line": 144,
+    "total": 144,
+    "msg": "Scan Finished.",
+    "session_id": "cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53"
+  },
+  "images": {
+    "Amplitude": "/local/cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53/scan_amp.png",
+    "ToF": "/local/cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53/scan_tof.png",
+    "Energy": "/local/cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53/scan_eng.png"
+  },
+  "config": {
+    "com_port": "COM6",
+    "roi_w": 80.0,
+    "roi_h": 72.0,
+    "pitch": 0.5,
+    "speed": 25.0,
+    "accel_mode": "auto",
+    "accel_mm_s2": 800.0,
+    "accel_source": "auto_speed_based",
+    "ch1_range": 5.0,
+    "cols": 500,
+    "scan_name": "longrun_cycling_35c_2026-05-30_19-47-06_r124",
+    "base_out_dir": "data/raw/cscan",
+    "out_dir": "data/raw/cscan\\cscan_longrun_cycling_35c_2026-05-30_19-47-06_r124_2026-05-31_14-18-53",
+    "cmap": "turbo",
+    "save_waveforms": true
+  }
+}
